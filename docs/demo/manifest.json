@@ -1,0 +1,25 @@
+{
+  "frames": 12,
+  "steps": [
+    {
+      "title": "Step 1/4: Raw AOP Consolidation Policy Gate",
+      "command": "python3 -m aop_guard audit",
+      "exit_code": 2
+    },
+    {
+      "title": "Step 2/4: Hierarchy, Sign & IC Fault Diagnostics",
+      "command": "python3 -m aop_guard hierarchy",
+      "exit_code": 0
+    },
+    {
+      "title": "Step 3/4: Remediated Canonical Consolidation",
+      "command": "python3 -m aop_guard audit --mode remediated",
+      "exit_code": 0
+    },
+    {
+      "title": "Step 4/4: Multi-Entity FX Translation Bridge",
+      "command": "python3 -m aop_guard fx-bridge",
+      "exit_code": 0
+    }
+  ]
+}

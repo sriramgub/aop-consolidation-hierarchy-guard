@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 340" width="1120" height="340">
+  <rect width="1120" height="340" rx="16" fill="#F9FBF7" stroke="#D3DFCC" stroke-width="1.5"/>
+  <text x="40" y="42" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#213124">
+    Multi-Entity AOP Consolidation, Hierarchy Guard &amp; FX Bridge Architecture
+  </text>
+
+  <rect x="40" y="76" width="214" height="190" rx="12" fill="#FFFFFF" stroke="#BDD0B4" stroke-width="1.5"/>
+  <text x="58" y="106" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#466849">1. ENTITY SUBMISSIONS</text>
+  <text x="58" y="134" font-family="Arial, sans-serif" font-size="12" fill="#2B3D2E">4 Regional Subsidiaries</text>
+  <text x="58" y="154" font-family="Arial, sans-serif" font-size="11" fill="#526655">US-CORP (USD), UK-EMEA (GBP)</text>
+  <text x="58" y="172" font-family="Arial, sans-serif" font-size="11" fill="#526655">IN-APAC (INR), SG-APAC (SGD)</text>
+  <text x="58" y="202" font-family="Arial, sans-serif" font-size="12" fill="#2B3D2E">data/hierarchy.json</text>
+  <text x="58" y="222" font-family="Arial, sans-serif" font-size="11" fill="#526655">12 accounts, 38 GL lines</text>
+  <text x="58" y="240" font-family="Arial, sans-serif" font-size="11" fill="#526655">Budget vs. Constant-PY FX</text>
+
+  <line x1="254" y1="170" x2="296" y2="170" stroke="#5D7D5F" stroke-width="2"/>
+  <polygon points="296,164 308,170 296,176" fill="#5D7D5F"/>
+
+  <rect x="308" y="76" width="246" height="190" rx="12" fill="#F1F6ED" stroke="#5D7D5F" stroke-width="1.8"/>
+  <text x="326" y="106" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#3D5E40">2. HIERARCHY &amp; IC GUARD</text>
+  <text x="326" y="134" font-family="Arial, sans-serif" font-size="12" fill="#213124">run_consolidation_audit()</text>
+  <text x="326" y="156" font-family="Arial, sans-serif" font-size="11" fill="#3E5141">- Shared-parent double-count</text>
+  <text x="326" y="176" font-family="Arial, sans-serif" font-size="11" fill="#3E5141">- Orphan unmapped accounts</text>
+  <text x="326" y="196" font-family="Arial, sans-serif" font-size="11" fill="#3E5141">- Contra-revenue sign-flips</text>
+  <text x="326" y="216" font-family="Arial, sans-serif" font-size="11" fill="#3E5141">- IC elimination &amp; plug check</text>
+  <text x="326" y="236" font-family="Arial, sans-serif" font-size="11" fill="#3E5141">- Budget vs. Constant-PY FX</text>
+
+  <line x1="554" y1="170" x2="596" y2="170" stroke="#5D7D5F" stroke-width="2"/>
+  <polygon points="596,164 608,170 596,176" fill="#5D7D5F"/>
+
+  <rect x="608" y="76" width="218" height="190" rx="12" fill="#FFFFFF" stroke="#BDD0B4" stroke-width="1.5"/>
+  <text x="626" y="106" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#466849">3. SQLITE CONSOL LEDGER</text>
+  <text x="626" y="134" font-family="Arial, sans-serif" font-size="12" fill="#2B3D2E">aop_consolidation_schema.sql</text>
+  <text x="626" y="156" font-family="Arial, sans-serif" font-size="11" fill="#526655">vw_consolidated_pnl</text>
+  <text x="626" y="176" font-family="Arial, sans-serif" font-size="11" fill="#526655">vw_entity_fx_bridge</text>
+  <text x="626" y="196" font-family="Arial, sans-serif" font-size="11" fill="#526655">vw_ic_elimination_audit</text>
+  <text x="626" y="226" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#2D6A4F">Conservation Drift: $0.00</text>
+
+  <line x1="826" y1="170" x2="868" y2="170" stroke="#5D7D5F" stroke-width="2"/>
+  <polygon points="868,164 880,170 868,176" fill="#5D7D5F"/>
+
+  <rect x="880" y="76" width="200" height="190" rx="12" fill="#FFFFFF" stroke="#5D7D5F" stroke-width="1.6"/>
+  <text x="896" y="106" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#466849">4. CI &amp; POLICY GATES</text>
+  <text x="896" y="134" font-family="Arial, sans-serif" font-size="11" fill="#2B3D2E">audit (raw) -&gt; exit 2</text>
+  <text x="896" y="154" font-family="Arial, sans-serif" font-size="11" fill="#2B3D2E">audit --mode remediated -&gt; 0</text>
+  <text x="896" y="174" font-family="Arial, sans-serif" font-size="11" fill="#2B3D2E">fx-bridge -&gt; entity table</text>
+  <text x="896" y="194" font-family="Arial, sans-serif" font-size="11" fill="#2B3D2E">hierarchy -&gt; 5 fault trace</text>
+  <text x="896" y="226" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#4E6E50">Resolution Floor: 2.63%</text>
+
+  <text x="40" y="308" font-family="Arial, sans-serif" font-size="12" fill="#526655">
+    Zero external runtime dependencies | 97 unit &amp; property tests | 99.43% line coverage
+  </text>
+</svg>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AOP Consolidation Hierarchy Guard | Interactive Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="glass hero">
+      <div>
+        <div class="eyebrow">Enterprise FP&amp;A Consolidation Controls</div>
+        <h1>AOP Consolidation Hierarchy Guard</h1>
+        <p class="subtitle">
+          Deterministic multi-entity Annual Operating Plan validator catching Essbase-style
+          shared-parent double-counts, orphan accounts, contra-revenue sign-flips, asymmetric
+          intercompany plugs, and non-USD FX translation variance across 4 regional subsidiaries.
+        </p>
+      </div>
+      <button class="theme-btn" id="themeToggle" type="button">Deep Moss Dark</button>
+    </header>
+
+    <section class="kpi-grid">
+      <div class="glass kpi-card">
+        <div class="kpi-label">Gross Masked Distortion</div>
+        <div class="kpi-value">$2,064,900.00</div>
+        <div class="kpi-note">5 offsetting faults net to +$247,300.00</div>
+      </div>
+      <div class="glass kpi-card">
+        <div class="kpi-label">Canonical EBITDA</div>
+        <div class="kpi-value">$11,112,100.00</div>
+        <div class="kpi-note">Raw submission overstated at $11,359,400.00</div>
+      </div>
+      <div class="glass kpi-card">
+        <div class="kpi-label">Pure FX Translation Impact</div>
+        <div class="kpi-value">+$68,250.00</div>
+        <div class="kpi-note">Constant Prior-Year FX EBITDA: $11,043,850.00</div>
+      </div>
+      <div class="glass kpi-card">
+        <div class="kpi-label">SQLite Ledger Parity</div>
+        <div class="kpi-value">$0.00</div>
+        <div class="kpi-note">38 translated lines verified across 3 SQL views</div>
+      </div>
+    </section>
+
+    <section class="glass panel">
+      <h2>Interactive Non-USD FX Shock Simulator (GBP, INR, SGD)</h2>
+      <div class="controls">
+        <label for="fxRange"><strong>Non-USD FX Shock vs. Budget Rate:</strong></label>
+        <input id="fxRange" type="range" min="0" max="4" step="1" value="2" />
+        <span class="pill" id="fxLabel">0.0% (Baseline)</span>
+      </div>
+      <div class="kpi-grid" style="margin-bottom: 0;">
+        <div class="glass kpi-card">
+          <div class="kpi-label">Consolidated EBITDA</div>
+          <div class="kpi-value" id="simEbitda">$11,112,100.00</div>
+        </div>
+        <div class="glass kpi-card">
+          <div class="kpi-label">Constant-PY FX EBITDA</div>
+          <div class="kpi-value" id="simCpy">$11,043,850.00</div>
+        </div>
+        <div class="glass kpi-card">
+          <div class="kpi-label">Net FX Translation Impact</div>
+          <div class="kpi-value" id="simFx">+$68,250.00</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="glass panel">
+      <h2>Detected Hierarchy, Sign &amp; Intercompany Faults (Raw Mode)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Fault Type</th>
+            <th>Entity</th>
+            <th>Account</th>
+            <th class="num">EBITDA Impact</th>
+            <th>Diagnostic Detail</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>SHARED_PARENT_DOUBLE_COUNT</strong></td><td>US-CORP</td><td><code>OPEX_SHARED_CLOUD</code></td><td class='num'>$-640,000.00</td><td>Account OPEX_SHARED_CLOUD attached to 2 parents ['TOTAL_COGS', 'TOTAL_OPEX']; double-counted $640,000.00.</td></tr>
+          <tr><td><strong>CONTRA_SIGN_FLIP</strong></td><td>UK-EMEA</td><td><code>REV_CONTRA_REBATES</code></td><td class='num'>$+793,600.00</td><td>Contra-revenue REV_CONTRA_REBATES submitted positive ($396,800.00); inflates EBITDA by $793,600.00.</td></tr>
+          <tr><td><strong>SHARED_PARENT_DOUBLE_COUNT</strong></td><td>UK-EMEA</td><td><code>OPEX_SHARED_CLOUD</code></td><td class='num'>$-268,800.00</td><td>Account OPEX_SHARED_CLOUD attached to 2 parents ['TOTAL_COGS', 'TOTAL_OPEX']; double-counted $268,800.00.</td></tr>
+          <tr><td><strong>ORPHAN_UNMAPPED_ACCOUNT</strong></td><td>SG-APAC</td><td><code>OPEX_ORPHAN_REGIONAL_IT</code></td><td class='num'>$+285,000.00</td><td>Account OPEX_ORPHAN_REGIONAL_IT has zero raw parents; $285,000.00 dropped from naive consolidation.</td></tr>
+          <tr><td><strong>IC_ELIMINATION_IMBALANCE</strong></td><td>CONSOLIDATED</td><td><code>REV_IC_SHARED_SVC / OPEX_IC_SHARED_SVC</code></td><td class='num'>$+77,500.00</td><td>IC Revenue ($1,450,000.00) exceeds IC Expense ($1,372,500.00) by $77,500.00.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="glass panel">
+      <h2>Entity-Level FX Translation Bridge (Baseline)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>Region</th>
+            <th>Currency</th>
+            <th class="num">Budget FX EBITDA</th>
+            <th class="num">Constant-PY FX EBITDA</th>
+            <th class="num">Pure FX Impact</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>IN-APAC</strong></td><td>APAC</td><td>INR</td><td class='num'>$1,746,400.00</td><td class='num'>$1,790,800.00</td><td class='num'>$-44,400.00</td></tr>
+          <tr><td><strong>SG-APAC</strong></td><td>APAC</td><td>SGD</td><td class='num'>$1,252,500.00</td><td class='num'>$1,227,450.00</td><td class='num'>$+25,050.00</td></tr>
+          <tr><td><strong>UK-EMEA</strong></td><td>EMEA</td><td>GBP</td><td class='num'>$2,803,200.00</td><td class='num'>$2,715,600.00</td><td class='num'>$+87,600.00</td></tr>
+          <tr><td><strong>US-CORP</strong></td><td>NA</td><td>USD</td><td class='num'>$5,310,000.00</td><td class='num'>$5,310,000.00</td><td class='num'>$+0.00</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="chart-grid">
+      <div class="glass chart-card">
+        <img src="charts/ebitda_distortion_waterfall.png" alt="EBITDA distortion bridge chart" />
+      </div>
+      <div class="glass chart-card">
+        <img src="charts/entity_fx_bridge.png" alt="Entity FX translation bridge chart" />
+      </div>
+      <div class="glass chart-card">
+        <img src="charts/fx_shock_sensitivity.png" alt="FX shock sensitivity curve chart" />
+      </div>
+    </section>
+
+    <footer>
+      Built by Sriram Gubbala | Deterministic Python 3.11+ &amp; SQLite Multi-Entity AOP Consolidation Guard
+    </footer>
+  </main>
+
+  <script>
+    const fxData = [{"fx_shock_pct": -10.0, "canonical_ebitda_usd": 10531890.0, "constant_py_ebitda_usd": 11043850.0, "fx_translation_impact_usd": -511960.0}, {"fx_shock_pct": -5.0, "canonical_ebitda_usd": 10821995.0, "constant_py_ebitda_usd": 11043850.0, "fx_translation_impact_usd": -221855.0}, {"fx_shock_pct": 0.0, "canonical_ebitda_usd": 11112100.0, "constant_py_ebitda_usd": 11043850.0, "fx_translation_impact_usd": 68250.0}, {"fx_shock_pct": 5.0, "canonical_ebitda_usd": 11402205.0, "constant_py_ebitda_usd": 11043850.0, "fx_translation_impact_usd": 358355.0}, {"fx_shock_pct": 10.0, "canonical_ebitda_usd": 11692310.0, "constant_py_ebitda_usd": 11043850.0, "fx_translation_impact_usd": 648460.0}];
+    const fmt = (n) => "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const fmtSigned = (n) => (Number(n) >= 0 ? "+" : "-") + fmt(Math.abs(n));
+    const slider = document.getElementById("fxRange");
+    const updateFx = () => {
+      const row = fxData[Number(slider.value)];
+      const sh = Number(row.fx_shock_pct);
+      document.getElementById("fxLabel").textContent = (sh > 0 ? "+" : "") + sh.toFixed(1) + "%";
+      document.getElementById("simEbitda").textContent = fmt(row.canonical_ebitda_usd);
+      document.getElementById("simCpy").textContent = fmt(row.constant_py_ebitda_usd);
+      document.getElementById("simFx").textContent = fmtSigned(row.fx_translation_impact_usd);
+    };
+    slider.addEventListener("input", updateFx);
+
+    const btn = document.getElementById("themeToggle");
+    btn.addEventListener("click", () => {
+      const html = document.documentElement;
+      const next = html.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      html.setAttribute("data-theme", next);
+      btn.textContent = next === "dark" ? "Sage Silk Light" : "Deep Moss Dark";
+    });
+  </script>
+</body>
+</html>
