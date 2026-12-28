@@ -1,0 +1,52 @@
+{
+  "fiscal_year": "FY2026 AOP",
+  "entities": [
+    { "entity_code": "US-CORP", "region": "NA", "currency": "USD" },
+    { "entity_code": "UK-EMEA", "region": "EMEA", "currency": "GBP" },
+    { "entity_code": "IN-APAC", "region": "APAC", "currency": "INR" },
+    { "entity_code": "SG-APAC", "region": "APAC", "currency": "SGD" }
+  ],
+  "submissions": [
+    { "entity_code": "US-CORP", "account_code": "REV_TXN_FEES", "local_amount": 18400000.00 },
+    { "entity_code": "US-CORP", "account_code": "REV_DATA_ANALYTICS", "local_amount": 4950000.00 },
+    { "entity_code": "US-CORP", "account_code": "REV_CONTRA_REBATES", "local_amount": -920000.00 },
+    { "entity_code": "US-CORP", "account_code": "REV_IC_SHARED_SVC", "local_amount": 1450000.00 },
+    { "entity_code": "US-CORP", "account_code": "COGS_NETWORK_INFRA", "local_amount": 4120000.00 },
+    { "entity_code": "US-CORP", "account_code": "COGS_SETTLEMENT_OPS", "local_amount": 2280000.00 },
+    { "entity_code": "US-CORP", "account_code": "OPEX_TECH_ENG", "local_amount": 5340000.00 },
+    { "entity_code": "US-CORP", "account_code": "OPEX_SALES_MKT", "local_amount": 2760000.00 },
+    { "entity_code": "US-CORP", "account_code": "OPEX_GA_FINANCE", "local_amount": 1980000.00 },
+    { "entity_code": "US-CORP", "account_code": "OPEX_SHARED_CLOUD", "local_amount": 640000.00 },
+
+    { "entity_code": "UK-EMEA", "account_code": "REV_TXN_FEES", "local_amount": 7200000.00 },
+    { "entity_code": "UK-EMEA", "account_code": "REV_DATA_ANALYTICS", "local_amount": 1850000.00 },
+    { "entity_code": "UK-EMEA", "account_code": "REV_CONTRA_REBATES", "local_amount": 310000.00 },
+    { "entity_code": "UK-EMEA", "account_code": "COGS_NETWORK_INFRA", "local_amount": 1640000.00 },
+    { "entity_code": "UK-EMEA", "account_code": "COGS_SETTLEMENT_OPS", "local_amount": 890000.00 },
+    { "entity_code": "UK-EMEA", "account_code": "OPEX_TECH_ENG", "local_amount": 1920000.00 },
+    { "entity_code": "UK-EMEA", "account_code": "OPEX_SALES_MKT", "local_amount": 1150000.00 },
+    { "entity_code": "UK-EMEA", "account_code": "OPEX_GA_FINANCE", "local_amount": 740000.00 },
+    { "entity_code": "UK-EMEA", "account_code": "OPEX_SHARED_CLOUD", "local_amount": 210000.00 },
+    { "entity_code": "UK-EMEA", "account_code": "OPEX_IC_SHARED_SVC", "local_amount": 650000.00 },
+
+    { "entity_code": "IN-APAC", "account_code": "REV_TXN_FEES", "local_amount": 485000000.00 },
+    { "entity_code": "IN-APAC", "account_code": "REV_DATA_ANALYTICS", "local_amount": 122000000.00 },
+    { "entity_code": "IN-APAC", "account_code": "REV_CONTRA_REBATES", "local_amount": -24000000.00 },
+    { "entity_code": "IN-APAC", "account_code": "COGS_NETWORK_INFRA", "local_amount": 108000000.00 },
+    { "entity_code": "IN-APAC", "account_code": "COGS_SETTLEMENT_OPS", "local_amount": 64000000.00 },
+    { "entity_code": "IN-APAC", "account_code": "OPEX_TECH_ENG", "local_amount": 146000000.00 },
+    { "entity_code": "IN-APAC", "account_code": "OPEX_SALES_MKT", "local_amount": 72000000.00 },
+    { "entity_code": "IN-APAC", "account_code": "OPEX_GA_FINANCE", "local_amount": 45000000.00 },
+    { "entity_code": "IN-APAC", "account_code": "OPEX_IC_SHARED_SVC", "local_amount": 45805084.75 },
+
+    { "entity_code": "SG-APAC", "account_code": "REV_TXN_FEES", "local_amount": 5400000.00 },
+    { "entity_code": "SG-APAC", "account_code": "REV_DATA_ANALYTICS", "local_amount": 1620000.00 },
+    { "entity_code": "SG-APAC", "account_code": "REV_CONTRA_REBATES", "local_amount": -190000.00 },
+    { "entity_code": "SG-APAC", "account_code": "COGS_NETWORK_INFRA", "local_amount": 1240000.00 },
+    { "entity_code": "SG-APAC", "account_code": "COGS_SETTLEMENT_OPS", "local_amount": 680000.00 },
+    { "entity_code": "SG-APAC", "account_code": "OPEX_TECH_ENG", "local_amount": 1480000.00 },
+    { "entity_code": "SG-APAC", "account_code": "OPEX_SALES_MKT", "local_amount": 860000.00 },
+    { "entity_code": "SG-APAC", "account_code": "OPEX_GA_FINANCE", "local_amount": 520000.00 },
+    { "entity_code": "SG-APAC", "account_code": "OPEX_ORPHAN_REGIONAL_IT", "local_amount": 380000.00 }
+  ]
+}

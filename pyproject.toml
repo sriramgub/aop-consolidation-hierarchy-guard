@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aop-consolidation-hierarchy-guard"
+version = "1.0.0"
+description = "Deterministic multi-entity AOP consolidation, hierarchy guard, IC elimination, and FX bridge engine."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [
+  {name = "Sriram Gubbala", email = "sriramgubbala@mycvcareer.com"}
+]
+
+[project.scripts]
+aop-guard = "aop_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

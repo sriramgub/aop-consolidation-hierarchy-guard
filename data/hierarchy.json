@@ -1,0 +1,119 @@
+{
+  "hierarchy_name": "FY2026_GLOBAL_PNL_CONSOLIDATION",
+  "root_node": "CONSOL_EBITDA",
+  "sections": {
+    "NET_REVENUE": { "label": "Net Revenue", "ebitda_sign": 1 },
+    "TOTAL_COGS": { "label": "Cost of Revenue", "ebitda_sign": -1 },
+    "TOTAL_OPEX": { "label": "Operating Expenses", "ebitda_sign": -1 }
+  },
+  "accounts": [
+    {
+      "account_code": "REV_TXN_FEES",
+      "account_name": "Transaction Processing Fees",
+      "canonical_parent": "NET_REVENUE",
+      "raw_parents": ["NET_REVENUE"],
+      "expected_sign": 1,
+      "is_contra": false,
+      "is_intercompany": false
+    },
+    {
+      "account_code": "REV_DATA_ANALYTICS",
+      "account_name": "Data & Risk Analytics Subscriptions",
+      "canonical_parent": "NET_REVENUE",
+      "raw_parents": ["NET_REVENUE"],
+      "expected_sign": 1,
+      "is_contra": false,
+      "is_intercompany": false
+    },
+    {
+      "account_code": "REV_CONTRA_REBATES",
+      "account_name": "Client Volume Rebates (Contra)",
+      "canonical_parent": "NET_REVENUE",
+      "raw_parents": ["NET_REVENUE"],
+      "expected_sign": -1,
+      "is_contra": true,
+      "is_intercompany": false
+    },
+    {
+      "account_code": "REV_IC_SHARED_SVC",
+      "account_name": "Intercompany Shared Services Revenue",
+      "canonical_parent": "NET_REVENUE",
+      "raw_parents": ["NET_REVENUE"],
+      "expected_sign": 1,
+      "is_contra": false,
+      "is_intercompany": true
+    },
+    {
+      "account_code": "COGS_NETWORK_INFRA",
+      "account_name": "Payment Network & Cloud Infrastructure",
+      "canonical_parent": "TOTAL_COGS",
+      "raw_parents": ["TOTAL_COGS"],
+      "expected_sign": 1,
+      "is_contra": false,
+      "is_intercompany": false
+    },
+    {
+      "account_code": "COGS_SETTLEMENT_OPS",
+      "account_name": "Clearing & Settlement Operations",
+      "canonical_parent": "TOTAL_COGS",
+      "raw_parents": ["TOTAL_COGS"],
+      "expected_sign": 1,
+      "is_contra": false,
+      "is_intercompany": false
+    },
+    {
+      "account_code": "OPEX_TECH_ENG",
+      "account_name": "Platform Engineering & Product",
+      "canonical_parent": "TOTAL_OPEX",
+      "raw_parents": ["TOTAL_OPEX"],
+      "expected_sign": 1,
+      "is_contra": false,
+      "is_intercompany": false
+    },
+    {
+      "account_code": "OPEX_SALES_MKT",
+      "account_name": "Commercial & Client Marketing",
+      "canonical_parent": "TOTAL_OPEX",
+      "raw_parents": ["TOTAL_OPEX"],
+      "expected_sign": 1,
+      "is_contra": false,
+      "is_intercompany": false
+    },
+    {
+      "account_code": "OPEX_GA_FINANCE",
+      "account_name": "Corporate Finance, Risk & Legal",
+      "canonical_parent": "TOTAL_OPEX",
+      "raw_parents": ["TOTAL_OPEX"],
+      "expected_sign": 1,
+      "is_contra": false,
+      "is_intercompany": false
+    },
+    {
+      "account_code": "OPEX_SHARED_CLOUD",
+      "account_name": "Enterprise Shared Cloud Security",
+      "canonical_parent": "TOTAL_OPEX",
+      "raw_parents": ["TOTAL_COGS", "TOTAL_OPEX"],
+      "expected_sign": 1,
+      "is_contra": false,
+      "is_intercompany": false
+    },
+    {
+      "account_code": "OPEX_IC_SHARED_SVC",
+      "account_name": "Intercompany Shared Services Expense",
+      "canonical_parent": "TOTAL_OPEX",
+      "raw_parents": ["TOTAL_OPEX"],
+      "expected_sign": 1,
+      "is_contra": false,
+      "is_intercompany": true
+    },
+    {
+      "account_code": "OPEX_ORPHAN_REGIONAL_IT",
+      "account_name": "Regional APAC Branch IT Support",
+      "canonical_parent": "TOTAL_OPEX",
+      "raw_parents": [],
+      "expected_sign": 1,
+      "is_contra": false,
+      "is_intercompany": false
+    }
+  ]
+}

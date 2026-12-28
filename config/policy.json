@@ -1,0 +1,16 @@
+{
+  "fiscal_year": "FY2026 AOP",
+  "reporting_currency": "USD",
+  "max_ic_imbalance_usd": 1000.0,
+  "max_ebitda_distortion_usd": 50000.0,
+  "max_sql_drift_usd": 0.05,
+  "require_zero_orphans": true,
+  "require_zero_shared_double_counts": true,
+  "require_zero_contra_sign_flips": true,
+  "fx_rates": {
+    "USD": { "budget": 1.0, "constant_py": 1.0 },
+    "GBP": { "budget": 1.28, "constant_py": 1.24 },
+    "INR": { "budget": 0.0118, "constant_py": 0.0121 },
+    "SGD": { "budget": 0.75, "constant_py": 0.735 }
+  }
+}
