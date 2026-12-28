@@ -1,0 +1,20 @@
+{
+  "experiment": "exp03_ic_elimination_audit",
+  "ic_gross_revenue_usd": 1450000.0,
+  "ic_gross_expense_usd": 1372500.0,
+  "ic_imbalance_plug_usd": 77500.0,
+  "ic_accounts": [
+    {
+      "account_code": "OPEX_IC_SHARED_SVC",
+      "line_count": 2,
+      "gross_ic_usd": 1372500.0,
+      "eliminated_ic_usd": 1372500.0
+    },
+    {
+      "account_code": "REV_IC_SHARED_SVC",
+      "line_count": 1,
+      "gross_ic_usd": 1450000.0,
+      "eliminated_ic_usd": 1450000.0
+    }
+  ]
+}

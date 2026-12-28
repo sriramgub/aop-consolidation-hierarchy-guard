@@ -64,7 +64,8 @@ def main(argv: list[str] | None = None) -> int:
             print(f"Canonical Consolidated EBITDA: ${res.canonical_ebitda_usd:>14,.2f}")
             print(f"Total EBITDA Distortion:       ${res.total_ebitda_distortion_usd:>+14,.2f}")
             print(f"Constant-FX EBITDA (PY FX):    ${res.canonical_constant_py_ebitda_usd:>14,.2f}")
-            print(f"Pure FX Translation Impact:    ${res.fx_translation_ebitda_impact_usd:>+14,.2f}")
+            fx_imp = res.fx_translation_ebitda_impact_usd
+            print(f"Pure FX Translation Impact:    ${fx_imp:>+14,.2f}")
             print(f"IC Elimination Plug:           ${res.ic_imbalance_plug_usd:>+14,.2f}")
             print(f"SQLite Conservation Drift:     ${res.sql_conservation_drift_usd:>14,.2f}")
             print(f"Faults Detected:               {res.fault_count}")
@@ -79,7 +80,11 @@ def main(argv: list[str] | None = None) -> int:
             fx_shock_pct=args.fx_shock_pct,
         )
         print(f"Entity FX Translation Bridge | {res.fiscal_year} | shock={args.fx_shock_pct:+.1f}%")
-        print(f"{'Entity':<10} {'CCY':<5} {'Budget EBITDA':>16} {'Const-PY EBITDA':>17} {'FX Impact':>14}")
+        hdr = (
+            f"{'Entity':<10} {'CCY':<5} {'Budget EBITDA':>16} "
+            f"{'Const-PY EBITDA':>17} {'FX Impact':>14}"
+        )
+        print(hdr)
         for ent in res.entity_fx_bridge:
             print(
                 f"{ent.entity_code:<10} {ent.currency:<5} "

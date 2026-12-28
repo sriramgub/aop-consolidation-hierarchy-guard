@@ -1,0 +1,76 @@
+{
+  "experiment": "exp02_fx_translation_sensitivity",
+  "shocks_pct": [
+    -10.0,
+    -5.0,
+    0.0,
+    5.0,
+    10.0
+  ],
+  "rows": [
+    {
+      "fx_shock_pct": -10.0,
+      "canonical_ebitda_usd": 10531890.0,
+      "constant_py_ebitda_usd": 11043850.0,
+      "fx_translation_impact_usd": -511960.0
+    },
+    {
+      "fx_shock_pct": -5.0,
+      "canonical_ebitda_usd": 10821995.0,
+      "constant_py_ebitda_usd": 11043850.0,
+      "fx_translation_impact_usd": -221855.0
+    },
+    {
+      "fx_shock_pct": 0.0,
+      "canonical_ebitda_usd": 11112100.0,
+      "constant_py_ebitda_usd": 11043850.0,
+      "fx_translation_impact_usd": 68250.0
+    },
+    {
+      "fx_shock_pct": 5.0,
+      "canonical_ebitda_usd": 11402205.0,
+      "constant_py_ebitda_usd": 11043850.0,
+      "fx_translation_impact_usd": 358355.0
+    },
+    {
+      "fx_shock_pct": 10.0,
+      "canonical_ebitda_usd": 11692310.0,
+      "constant_py_ebitda_usd": 11043850.0,
+      "fx_translation_impact_usd": 648460.0
+    }
+  ],
+  "baseline_entities": [
+    {
+      "entity_code": "IN-APAC",
+      "region": "APAC",
+      "currency": "INR",
+      "budget_ebitda_usd": 1746400.0,
+      "constant_py_ebitda_usd": 1790800.0,
+      "fx_ebitda_impact_usd": -44400.0
+    },
+    {
+      "entity_code": "SG-APAC",
+      "region": "APAC",
+      "currency": "SGD",
+      "budget_ebitda_usd": 1252500.0,
+      "constant_py_ebitda_usd": 1227450.0,
+      "fx_ebitda_impact_usd": 25050.0
+    },
+    {
+      "entity_code": "UK-EMEA",
+      "region": "EMEA",
+      "currency": "GBP",
+      "budget_ebitda_usd": 2803200.0,
+      "constant_py_ebitda_usd": 2715600.0,
+      "fx_ebitda_impact_usd": 87600.0
+    },
+    {
+      "entity_code": "US-CORP",
+      "region": "NA",
+      "currency": "USD",
+      "budget_ebitda_usd": 5310000.0,
+      "constant_py_ebitda_usd": 5310000.0,
+      "fx_ebitda_impact_usd": 0.0
+    }
+  ]
+}

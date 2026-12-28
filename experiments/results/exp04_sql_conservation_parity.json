@@ -1,0 +1,32 @@
+{
+  "experiment": "exp04_sql_conservation_parity",
+  "rows_persisted": 38,
+  "sections_checked": 3,
+  "max_abs_drift_usd": 0.0,
+  "comparisons": [
+    {
+      "section": "NET_REVENUE",
+      "python_budget_usd": 45619100.0,
+      "sql_budget_usd": 45619100.0,
+      "sql_constant_py_usd": 45341950.0,
+      "sql_ebitda_contrib_usd": 45619100.0,
+      "abs_drift_usd": 0.0
+    },
+    {
+      "section": "TOTAL_COGS",
+      "python_budget_usd": 13108000.0,
+      "sql_budget_usd": 13108000.0,
+      "sql_constant_py_usd": 13029600.0,
+      "sql_ebitda_contrib_usd": -13108000.0,
+      "abs_drift_usd": 0.0
+    },
+    {
+      "section": "TOTAL_OPEX",
+      "python_budget_usd": 21399000.0,
+      "sql_budget_usd": 21399000.0,
+      "sql_constant_py_usd": 21268500.0,
+      "sql_ebitda_contrib_usd": -21399000.0,
+      "abs_drift_usd": 0.0
+    }
+  ]
+}

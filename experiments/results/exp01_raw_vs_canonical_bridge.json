@@ -1,0 +1,102 @@
+{
+  "experiment": "exp01_raw_vs_canonical_bridge",
+  "summary": {
+    "fiscal_year": "FY2026 AOP",
+    "mode": "raw",
+    "entity_count": 4,
+    "account_count": 12,
+    "submission_line_count": 38,
+    "raw_revenue_usd": 47862700.0,
+    "raw_cogs_usd": 14016800.0,
+    "raw_opex_usd": 22486500.0,
+    "raw_ebitda_usd": 11359400.0,
+    "canonical_revenue_usd": 45619100.0,
+    "canonical_cogs_usd": 13108000.0,
+    "canonical_opex_usd": 21399000.0,
+    "canonical_ebitda_usd": 11112100.0,
+    "canonical_constant_py_ebitda_usd": 11043850.0,
+    "fx_translation_ebitda_impact_usd": 68250.0,
+    "total_ebitda_distortion_usd": 247300.0,
+    "shared_double_count_usd": 908800.0,
+    "orphan_dropped_opex_usd": 285000.0,
+    "contra_sign_flip_ebitda_impact_usd": 793600.0,
+    "ic_gross_revenue_usd": 1450000.0,
+    "ic_gross_expense_usd": 1372500.0,
+    "ic_imbalance_plug_usd": 77500.0,
+    "sql_conservation_drift_usd": 0.0,
+    "fault_count": 5,
+    "resolution_floor_pct": 2.63,
+    "faults": [
+      {
+        "fault_type": "SHARED_PARENT_DOUBLE_COUNT",
+        "entity_code": "US-CORP",
+        "account_code": "OPEX_SHARED_CLOUD",
+        "ebitda_impact_usd": -640000.0,
+        "detail": "Account OPEX_SHARED_CLOUD attached to 2 parents ['TOTAL_COGS', 'TOTAL_OPEX']; double-counted $640,000.00."
+      },
+      {
+        "fault_type": "CONTRA_SIGN_FLIP",
+        "entity_code": "UK-EMEA",
+        "account_code": "REV_CONTRA_REBATES",
+        "ebitda_impact_usd": 793600.0,
+        "detail": "Contra-revenue REV_CONTRA_REBATES submitted positive ($396,800.00); inflates EBITDA by $793,600.00."
+      },
+      {
+        "fault_type": "SHARED_PARENT_DOUBLE_COUNT",
+        "entity_code": "UK-EMEA",
+        "account_code": "OPEX_SHARED_CLOUD",
+        "ebitda_impact_usd": -268800.0,
+        "detail": "Account OPEX_SHARED_CLOUD attached to 2 parents ['TOTAL_COGS', 'TOTAL_OPEX']; double-counted $268,800.00."
+      },
+      {
+        "fault_type": "ORPHAN_UNMAPPED_ACCOUNT",
+        "entity_code": "SG-APAC",
+        "account_code": "OPEX_ORPHAN_REGIONAL_IT",
+        "ebitda_impact_usd": 285000.0,
+        "detail": "Account OPEX_ORPHAN_REGIONAL_IT has zero raw parents; $285,000.00 dropped from naive consolidation."
+      },
+      {
+        "fault_type": "IC_ELIMINATION_IMBALANCE",
+        "entity_code": "CONSOLIDATED",
+        "account_code": "REV_IC_SHARED_SVC / OPEX_IC_SHARED_SVC",
+        "ebitda_impact_usd": 77500.0,
+        "detail": "IC Revenue ($1,450,000.00) exceeds IC Expense ($1,372,500.00) by $77,500.00."
+      }
+    ],
+    "entity_fx_bridge": [
+      {
+        "entity_code": "IN-APAC",
+        "region": "APAC",
+        "currency": "INR",
+        "budget_ebitda_usd": 1746400.0,
+        "constant_py_ebitda_usd": 1790800.0,
+        "fx_ebitda_impact_usd": -44400.0
+      },
+      {
+        "entity_code": "SG-APAC",
+        "region": "APAC",
+        "currency": "SGD",
+        "budget_ebitda_usd": 1252500.0,
+        "constant_py_ebitda_usd": 1227450.0,
+        "fx_ebitda_impact_usd": 25050.0
+      },
+      {
+        "entity_code": "UK-EMEA",
+        "region": "EMEA",
+        "currency": "GBP",
+        "budget_ebitda_usd": 2803200.0,
+        "constant_py_ebitda_usd": 2715600.0,
+        "fx_ebitda_impact_usd": 87600.0
+      },
+      {
+        "entity_code": "US-CORP",
+        "region": "NA",
+        "currency": "USD",
+        "budget_ebitda_usd": 5310000.0,
+        "constant_py_ebitda_usd": 5310000.0,
+        "fx_ebitda_impact_usd": 0.0
+      }
+    ]
+  },
+  "gross_abs_distortion_usd": 2064900.0
+}
